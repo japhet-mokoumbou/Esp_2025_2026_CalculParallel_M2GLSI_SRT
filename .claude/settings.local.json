@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"C:\\\\Program Files\\\\Java\\\\jdk-17\\\\bin\\\\javac.exe\" -d out -sourcepath src src/schedule/guidedSelfSchedule.java src/parallel/CalculPI_Parallel_StaticGuidedSelf.java)",
+      "Bash(\"C:\\\\Program Files\\\\Java\\\\jdk-17\\\\bin\\\\java.exe\" -cp out parallel.CalculPI_Parallel_StaticGuidedSelf)"
+    ]
+  }
+}
